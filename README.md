@@ -160,7 +160,7 @@ It also includes basic query-length and result-row limits.
 ### Step 1: Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/AdarshHule/powerbi-semantic-mcp.git
 ```
 
 ### Step 2: Navigate to the project
