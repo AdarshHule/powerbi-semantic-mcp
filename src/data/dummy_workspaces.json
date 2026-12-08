@@ -1,0 +1,23 @@
+
+{
+  "workspaces": [
+    {
+      "workspace_id": "ws_finance_001",
+      "workspace_name": "Finance Analytics",
+      "workspace_type": "Workspace",
+      "description": "Financial reporting and analysis"
+    },
+    {
+      "workspace_id": "ws_sales_001",
+      "workspace_name": "Sales Analytics",
+      "workspace_type": "Workspace",
+      "description": "Sales performance and revenue reporting"
+    },
+    {
+      "workspace_id": "ws_operations_001",
+      "workspace_name": "Operations Analytics",
+      "workspace_type": "Workspace",
+      "description": "Operational performance reporting"
+    }
+  ]
+}

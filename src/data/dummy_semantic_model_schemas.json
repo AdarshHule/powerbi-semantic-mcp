@@ -1,0 +1,66 @@
+
+{
+  "schemas": [
+    {
+      "model_id": "model_finance_001",
+      "tables": [
+        {
+          "table_name": "FactActuals",
+          "columns": [
+            {
+              "column_name": "TransactionID",
+              "data_type": "Int64"
+            },
+            {
+              "column_name": "DepartmentID",
+              "data_type": "Int64"
+            },
+            {
+              "column_name": "Amount",
+              "data_type": "Decimal"
+            },
+            {
+              "column_name": "TransactionDate",
+              "data_type": "Date"
+            }
+          ]
+        },
+        {
+          "table_name": "DimDepartment",
+          "columns": [
+            {
+              "column_name": "DepartmentID",
+              "data_type": "Int64"
+            },
+            {
+              "column_name": "DepartmentName",
+              "data_type": "String"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "measure_name": "Total Actuals",
+          "expression": "SUM(FactActuals[Amount])",
+          "description": "Total actual expenditure"
+        },
+        {
+          "measure_name": "Transaction Count",
+          "expression": "COUNT(FactActuals[TransactionID])",
+          "description": "Number of financial transactions"
+        }
+      ],
+      "relationships": [
+        {
+          "from_table": "FactActuals",
+          "from_column": "DepartmentID",
+          "to_table": "DimDepartment",
+          "to_column": "DepartmentID",
+          "cardinality": "ManyToOne",
+          "cross_filter_direction": "Single"
+        }
+      ]
+    }
+  ]
+}

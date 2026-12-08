@@ -1,0 +1,40 @@
+{
+  "semantic_models": [
+    {
+      "model_id": "model_finance_001",
+      "workspace_id": "ws_finance_001",
+      "model_name": "Finance Performance Model",
+      "model_type": "SemanticModel",
+      "description": "Financial reporting and performance analysis",
+      "tables_count": 4,
+      "measures_count": 8
+    },
+    {
+      "model_id": "model_budget_001",
+      "workspace_id": "ws_finance_001",
+      "model_name": "Budget and Forecast Model",
+      "model_type": "SemanticModel",
+      "description": "Budget planning and financial forecasting",
+      "tables_count": 3,
+      "measures_count": 6
+    },
+    {
+      "model_id": "model_sales_001",
+      "workspace_id": "ws_sales_001",
+      "model_name": "Sales Performance Model",
+      "model_type": "SemanticModel",
+      "description": "Sales and revenue performance analysis",
+      "tables_count": 5,
+      "measures_count": 10
+    },
+    {
+      "model_id": "model_operations_001",
+      "workspace_id": "ws_operations_001",
+      "model_name": "Operations Performance Model",
+      "model_type": "SemanticModel",
+      "description": "Operational performance analysis",
+      "tables_count": 4,
+      "measures_count": 7
+    }
+  ]
+}
